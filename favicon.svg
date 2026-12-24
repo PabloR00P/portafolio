@@ -1,5 +1,9 @@
 <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64" role="img" aria-label="JP">
-  <rect width="64" height="64" rx="14" fill="#0c0d0e"/>
-  <rect x="3" y="3" width="58" height="58" rx="12" fill="none" stroke="#ff6b3d" stroke-width="2"/>
-  <text x="32" y="41" text-anchor="middle" font-family="Georgia, serif" font-size="22" font-weight="600" fill="#f3efe6">JP</text>
+  <rect width="64" height="64" rx="16" fill="#050b18"/>
+  <rect x="3" y="3" width="58" height="58" rx="13" fill="none" stroke="#3d7cff" stroke-width="2"/>
+  <circle cx="18" cy="18" r="3.2" fill="#7af0ff"/>
+  <circle cx="46" cy="20" r="2.4" fill="#3d7cff"/>
+  <circle cx="44" cy="46" r="3" fill="#7af0ff"/>
+  <path d="M18 18 L46 20 L44 46" fill="none" stroke="#7af0ff" stroke-width="1.4" opacity=".7"/>
+  <text x="32" y="40" text-anchor="middle" font-family="Arial, sans-serif" font-size="18" font-weight="700" fill="#eef6ff">JP</text>
 </svg>
