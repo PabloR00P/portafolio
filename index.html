@@ -3,48 +3,61 @@
   <head>
     <meta charset="UTF-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1" />
-    <title>José Pablo Rodríguez — Desarrollo web, e-commerce y software a medida</title>
+    <title>José Pablo Rodríguez — Automatización, sistemas y software a medida</title>
     <meta
       name="description"
-      content="Portafolio de José Pablo Rodríguez, ingeniero en Ciencias de la Computación y desarrollador full stack en Guatemala. Sitios web, tiendas en línea y software a medida."
+      content="Portafolio de José Pablo Rodríguez, ingeniero en Ciencias de la Computación y desarrollador full stack en Guatemala. Automatización de procesos, sitios, tiendas y sistemas conectados."
     />
-    <meta name="theme-color" content="#0c0d0e" />
+    <meta name="theme-color" content="#050b18" />
     <meta property="og:title" content="José Pablo Rodríguez" />
     <meta
       property="og:description"
-      content="Sitios, tiendas y sistemas a medida para negocios en Guatemala. Proyectos reales, en producción."
+      content="Automatización, sitios y sistemas a medida para negocios en Guatemala. Proyectos reales, en producción."
     />
     <meta property="og:type" content="website" />
     <meta property="og:locale" content="es_GT" />
+    <meta property="og:url" content="https://josepablorodriguez.com" />
     <meta property="og:image" content="./og.jpg" />
     <meta property="og:image:type" content="image/jpeg" />
     <meta property="og:image:width" content="1200" />
     <meta property="og:image:height" content="630" />
     <meta name="twitter:card" content="summary_large_image" />
+    <link rel="canonical" href="https://josepablorodriguez.com" />
     <link rel="icon" href="./favicon.svg" type="image/svg+xml" />
     <link rel="preconnect" href="https://fonts.googleapis.com" />
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
     <link
-      href="https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,500;9..144,600;9..144,700&family=IBM+Plex+Mono:wght@400;500&family=Outfit:wght@300;400;500;600&display=swap"
+      href="https://fonts.googleapis.com/css2?family=IBM+Plex+Mono:wght@400;500&family=Sora:wght@300;400;500;600&family=Syne:wght@500;600;700;800&display=swap"
       rel="stylesheet"
     />
-    <script type="module" crossorigin src="./index-jExdVDCM.js"></script>
-    <link rel="stylesheet" crossorigin href="./index-CGnehZ2l.css">
+    <link rel="stylesheet" href="./styles.css" />
+    <script src="./main.js" defer></script>
   </head>
   <body>
     <a class="skip-link" href="#contenido">Saltar al contenido</a>
+    <div class="page-mesh" aria-hidden="true"></div>
+    <div class="cursor-glow" id="cursor-glow" aria-hidden="true"></div>
 
     <header class="site-header" id="inicio">
       <div class="wrap header-inner">
         <a class="brand" href="#inicio" aria-label="José Pablo Rodríguez, inicio">
-          <span class="brand-mark" aria-hidden="true">JP</span>
+          <span class="brand-mark" aria-hidden="true">
+            <svg viewBox="0 0 40 40" width="40" height="40">
+              <circle cx="10" cy="12" r="2.4" fill="#7af0ff" />
+              <circle cx="30" cy="10" r="2" fill="#3d7cff" />
+              <circle cx="28" cy="30" r="2.4" fill="#7af0ff" />
+              <path d="M10 12 L30 10 L28 30" fill="none" stroke="#7af0ff" stroke-width="1.2" />
+              <text x="20" y="25" text-anchor="middle" fill="#eef6ff" font-size="9" font-family="Syne, sans-serif" font-weight="700">JP</text>
+            </svg>
+          </span>
           <span class="brand-text">
             <strong>José Pablo Rodríguez</strong>
-            <small>Full Stack · Guatemala</small>
+            <small>Sistemas · Automatización · Guatemala</small>
           </span>
         </a>
 
         <nav class="nav-desktop" aria-label="Principal">
+          <a href="#flujo">Flujo</a>
           <a href="#proyectos">Proyectos</a>
           <a href="#servicios">Servicios</a>
           <a href="#stack">Stack</a>
@@ -66,6 +79,7 @@
       </div>
 
       <nav class="nav-mobile" id="nav-mobile" hidden aria-label="Móvil">
+        <a href="#flujo">Flujo</a>
         <a href="#proyectos">Proyectos</a>
         <a href="#servicios">Servicios</a>
         <a href="#stack">Stack</a>
@@ -74,23 +88,48 @@
     </header>
 
     <main id="contenido">
-      <section class="hero wrap">
-        <p class="eyebrow">Ingeniero en Ciencias de la Computación · Guatemala</p>
-        <h1>José Pablo Rodríguez</h1>
-        <p class="hero-role">
-          Desarrollo web, e&#8209;commerce
-          <em>y software a medida.</em>
-        </p>
-        <p class="lead">
-          Diseño y construyo productos digitales rápidos, hechos para el negocio:
-          sitios y tiendas que venden, y sistemas que operan con claridad.
-        </p>
-        <div class="hero-actions">
-          <a class="btn btn-primary" href="#proyectos">Ver proyectos</a>
-          <a class="btn btn-ghost" href="#contacto">Hablemos</a>
+      <section class="hero">
+        <canvas class="hero-canvas" id="hero-canvas" aria-hidden="true"></canvas>
+        <div class="hero-grid wrap">
+          <div class="hero-copy">
+            <p class="eyebrow">
+              <span class="live-dot" aria-hidden="true"></span>
+              Ingeniero en Ciencias de la Computación · Guatemala
+            </p>
+            <h1>José Pablo<br />Rodríguez</h1>
+            <p class="hero-role">
+              Conecto sistemas.
+              <em>Automatizo procesos.</em>
+            </p>
+            <p class="lead">
+              Diseño sitios, tiendas y software a medida para que un negocio opere
+              con menos fricción: cada disparador encuentra su integración y cada
+              dato llega a donde tiene que llegar.
+            </p>
+            <div class="hero-actions">
+              <a class="btn btn-primary" href="#proyectos">Ver proyectos</a>
+              <a class="btn btn-ghost" href="#flujo">Ver el flujo</a>
+            </div>
+          </div>
+
+          <aside class="hero-hud glass" aria-label="Estado del sistema">
+            <p class="hud-kicker">Sistema en vivo</p>
+            <p class="hud-title">De la señal al resultado</p>
+            <ol class="hud-steps">
+              <li><span>01</span> Trigger</li>
+              <li><span>02</span> Integración</li>
+              <li><span>03</span> Procesamiento</li>
+              <li><span>04</span> Resultado</li>
+            </ol>
+            <p class="hud-note">Sitios, tiendas y plataformas públicas, listas para recorrer.</p>
+          </aside>
         </div>
 
-        <div class="hero-work" aria-label="Sitios en producción">
+        <div class="hero-work wrap" aria-label="Sitios en producción">
+          <a class="hero-thumb" href="https://connectaia.com" target="_blank" rel="noopener noreferrer">
+            <img src="./connecta.jpg" alt="Portada de Connecta, software a medida y soluciones con IA" width="1440" height="900" />
+            <span>Connecta</span>
+          </a>
           <a class="hero-thumb" href="https://vantagt.com" target="_blank" rel="noopener noreferrer">
             <img src="./vanta.jpg" alt="Portada de VANTA, tienda de la marca guatemalteca VANTA Band" width="1440" height="900" />
             <span>VANTA</span>
@@ -103,10 +142,66 @@
             <img src="./tsc.jpg" alt="Portada de TSC Renta de Vehículos" width="1440" height="900" />
             <span>TSC Renta</span>
           </a>
-          <a class="hero-thumb" href="https://connectaia.com" target="_blank" rel="noopener noreferrer">
-            <img src="./connecta.jpg" alt="Portada de Connecta, software a medida y soluciones con IA" width="1440" height="900" />
-            <span>Connecta</span>
-          </a>
+        </div>
+      </section>
+
+      <section class="section wrap" id="flujo">
+        <div class="section-head">
+          <p class="eyebrow">Cómo conecto procesos</p>
+          <h2>Un pulso recorre el sistema, de punta a punta.</h2>
+          <p class="section-lead">
+            Automatizar es unir piezas que ya existen: una señal entra, se
+            integra con el resto de la operación, se procesa y deja un resultado
+            usable. Toque cada etapa para ver qué ocurre.
+          </p>
+        </div>
+
+        <div class="flow-board glass" id="flow-board">
+          <ol class="flow-steps">
+            <li>
+              <button class="flow-node is-active" type="button" data-step="0" aria-pressed="true">
+                <span class="flow-index">01</span>
+                <strong>Trigger</strong>
+                <small>La señal entra</small>
+              </button>
+            </li>
+            <li>
+              <button class="flow-node" type="button" data-step="1" aria-pressed="false">
+                <span class="flow-index">02</span>
+                <strong>Integración</strong>
+                <small>Los sistemas hablan</small>
+              </button>
+            </li>
+            <li>
+              <button class="flow-node" type="button" data-step="2" aria-pressed="false">
+                <span class="flow-index">03</span>
+                <strong>Procesamiento</strong>
+                <small>La regla se ejecuta</small>
+              </button>
+            </li>
+            <li>
+              <button class="flow-node" type="button" data-step="3" aria-pressed="false">
+                <span class="flow-index">04</span>
+                <strong>Resultado</strong>
+                <small>La operación avanza</small>
+              </button>
+            </li>
+          </ol>
+
+          <div class="flow-rail" aria-hidden="true">
+            <span class="flow-rail-line"></span>
+            <span class="flow-rail-pulse" id="flow-pulse"></span>
+          </div>
+
+          <div class="flow-detail" id="flow-detail" aria-live="polite">
+            <p class="flow-detail-kicker">Etapa 01 · Trigger</p>
+            <h3>Todo empieza con una señal real del negocio.</h3>
+            <p>
+              Un pedido, una cita, un mensaje o una llamada. El sistema no espera
+              a que alguien copie datos a mano: captura el disparador y lo pone
+              en movimiento.
+            </p>
+          </div>
         </div>
       </section>
 
@@ -121,6 +216,37 @@
         </div>
 
         <div class="projects">
+          <article class="project reveal">
+            <a class="project-media" href="https://connectaia.com" target="_blank" rel="noopener noreferrer" aria-label="Visitar el sitio de Connecta">
+              <img src="./connecta.jpg" alt="Captura del sitio de Connecta" width="1440" height="900" />
+            </a>
+            <div class="project-body">
+              <p class="badge">Sitio corporativo y plataforma SaaS</p>
+              <h3>Connecta / MedAssistant</h3>
+              <p>
+                Sitio web de Connecta y página de su producto MedAssistant,
+                plataforma SaaS configurable para clínicas de todo tipo, con más
+                de 3 años de desarrollo: fichas de clientes y pacientes, módulo
+                de ventas y chatbot con inteligencia artificial integrado con
+                WhatsApp.
+              </p>
+              <ul class="tags">
+                <li>Go</li>
+                <li>JavaScript</li>
+                <li>IA y WhatsApp</li>
+                <li>Cloud</li>
+              </ul>
+              <div class="project-actions">
+                <a class="btn btn-primary" href="https://connectaia.com" target="_blank" rel="noopener noreferrer">
+                  Visitar sitio
+                </a>
+                <a class="btn btn-ghost" href="https://connectaia.com/medassistant/" target="_blank" rel="noopener noreferrer">
+                  Ver MedAssistant
+                </a>
+              </div>
+            </div>
+          </article>
+
           <article class="project reveal">
             <a class="project-media" href="https://vantagt.com" target="_blank" rel="noopener noreferrer" aria-label="Visitar el sitio de VANTA">
               <img src="./vanta.jpg" alt="Captura del sitio de VANTA" width="1440" height="900" />
@@ -191,47 +317,19 @@
             </div>
           </article>
 
-          <article class="project reveal">
-            <a class="project-media" href="https://connectaia.com" target="_blank" rel="noopener noreferrer" aria-label="Visitar el sitio de Connecta">
-              <img src="./connecta.jpg" alt="Captura del sitio de Connecta" width="1440" height="900" />
-            </a>
-            <div class="project-body">
-              <p class="badge">Sitio corporativo y plataforma SaaS</p>
-              <h3>Connecta / MedAssistant</h3>
-              <p>
-                Sitio web de Connecta y página de su producto MedAssistant,
-                plataforma SaaS configurable para clínicas de todo tipo, con más
-                de 3 años de desarrollo: fichas de clientes y pacientes, módulo
-                de ventas y chatbot con inteligencia artificial integrado con
-                WhatsApp.
-              </p>
-              <ul class="tags">
-                <li>Go</li>
-                <li>JavaScript</li>
-                <li>IA y WhatsApp</li>
-                <li>Cloud</li>
-              </ul>
-              <div class="project-actions">
-                <a class="btn btn-primary" href="https://connectaia.com" target="_blank" rel="noopener noreferrer">
-                  Visitar sitio
-                </a>
-                <a class="btn btn-ghost" href="https://connectaia.com/medassistant/" target="_blank" rel="noopener noreferrer">
-                  Ver MedAssistant
-                </a>
-              </div>
-            </div>
-          </article>
-
           <article class="project project-private reveal">
-            <div class="project-media project-media-abstract project-media-alt" aria-hidden="true">
-              <div class="abstract-panel">
+            <div class="project-media project-media-abstract" aria-hidden="true">
+              <div class="abstract-flow">
                 <p class="abstract-kicker">Sistemas a medida</p>
                 <p class="abstract-title">Reservas, cotizadores y PBX</p>
-                <div class="abstract-grid">
+                <div class="abstract-nodes">
                   <span>Citas</span>
                   <span>Planes</span>
                   <span>IVR</span>
                   <span>APIs</span>
+                </div>
+                <div class="abstract-links" aria-hidden="true">
+                  <i></i><i></i><i></i>
                 </div>
               </div>
             </div>
@@ -300,7 +398,7 @@
       <section class="section wrap" id="stack">
         <div class="section-head">
           <p class="eyebrow">Stack técnico</p>
-          <h2>Herramientas para construir y publicar con control.</h2>
+          <h2>Herramientas para construir, conectar y publicar con control.</h2>
         </div>
         <ul class="stack-list">
           <li>Go</li>
@@ -315,32 +413,18 @@
       </section>
 
       <section class="section wrap contact" id="contacto">
-        <div class="contact-card">
+        <div class="contact-card glass">
           <div class="contact-main">
             <p class="eyebrow">Contacto</p>
-            <h2>Si el proyecto necesita oficio, hablemos.</h2>
-            <p class="section-lead" id="contact-lead">
+            <h2>Si el proceso necesita conectarse, hablemos.</h2>
+            <p class="section-lead">
               Revise los proyectos y escriba por GitHub para conversar el caso.
             </p>
-
-            <div class="contact-actions" id="contact-actions"></div>
-
-            <form class="contact-form" id="contact-form" hidden>
-              <label>
-                Nombre
-                <input type="text" name="name" autocomplete="name" required maxlength="80" />
-              </label>
-              <label>
-                Negocio o proyecto
-                <input type="text" name="business" autocomplete="organization" maxlength="80" />
-              </label>
-              <label>
-                Mensaje
-                <textarea name="message" rows="4" required maxlength="800"></textarea>
-              </label>
-              <button class="btn btn-primary" type="submit" id="contact-submit">Enviar mensaje</button>
-              <p class="form-note" id="form-note"></p>
-            </form>
+            <div class="contact-actions">
+              <a class="btn btn-primary" href="https://github.com/PabloR00P" target="_blank" rel="noopener noreferrer">
+                Ver GitHub
+              </a>
+            </div>
           </div>
           <aside class="contact-aside">
             <p class="eyebrow">Disponible para</p>
@@ -359,6 +443,5 @@
       <p>© <span id="year"></span> José Pablo Rodríguez · Guatemala</p>
       <a href="https://github.com/PabloR00P" target="_blank" rel="noopener noreferrer">GitHub</a>
     </footer>
-
   </body>
 </html>
